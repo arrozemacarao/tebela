@@ -1,0 +1,142 @@
+/*geral*/
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+/*classes*/
+.topo{
+    background-color: #2f86d6;
+    position: relative;
+    width: 100%;
+    z-index: 1;
+    max-height: 20%;
+    min-height: 5%;
+    padding: 14px;
+}
+.topo p {
+  font-size: clamp(10px, 2vw, 16px);
+  color: #fff;
+}
+.topo h1 {
+  font-size: clamp(16px, 4vw, 32px);
+  color: #000;
+}
+.topo a {
+  font-size: clamp(10px, 2vw, 18px);
+  color: #fff;
+  text-decoration: none;
+  margin-left: 8px;
+}
+.topo-1{
+    position: relative;
+    left: 10%;
+    width: 60%;
+}
+.topo-1 img{
+    width: 6%;
+    height: 80%;
+    position: absolute;
+    left: -7%;
+    top: 20%;
+}
+.topo-2{
+    position: absolute;
+    right: 2%;
+    top: 35%;
+    text-align: center;
+}
+/*tabela*/
+h2{
+    font-size: clamp(8px, 4vw, 32px);
+}
+p{
+    font-size: clamp(6px, 2vw, 16px);
+}
+table{
+    width: 80%;
+    margin: 50px auto;
+    height: 100vh;
+}
+th{
+    border-bottom: 1px solid #f1f3f7;
+    border-right: 1px solid #f1f3f7;
+    background-color: #f1f3f7;
+}
+.azul{
+    display: inline-block;    
+    width: 14px;              
+    height: 14px;             
+    background-color: #00b7ff; 
+    border-radius: 50%;       
+    margin: auto;             
+}
+.um{
+    text-align: left;
+    width: 900;
+    background-color: #f1f3f7;
+}
+td{
+    text-align: center;
+    vertical-align: middle;
+    font-size: clamp(6px, 2vw, 16px);
+    border-bottom: 1px solid #f1f3f7;
+    border-right: 1px solid #f1f3f7;
+}
+.nao-existe{
+    visibility: hidden;
+}
+
+/*rodape*/
+.contatos{
+    width: 100%;
+    height: 30vh;
+    padding: 32px 6%;
+    color: #eee;
+    text-align: center;        /* Centraliza textos e inline-blocks */
+    display: flex;             /* Habilita flexbox */
+    flex-direction: column;    /* Coloca os elementos um abaixo do outro */
+    align-items: center;       /* Centraliza horizontalmente */
+    justify-content: center;   /* Centraliza verticalmente, se precisar */
+    background-color: #2f86d6;
+}
+.contatos h1{
+    font-size: clamp(20px, 4vw, 32px);
+    color: #000;
+    text-align: left; 
+}
+.contatos p{
+    font-size: clamp(14px, 2vw, 16px);
+}
+.contatos-1{
+    width: 20%;
+    margin-bottom: 40px;
+    position: relative;
+}
+.contatos-1 p{
+    text-align: left;
+    width: auto;
+}
+.contatos-1 img{
+    width: 40%;
+    height: 100%;
+    position: absolute;
+    left: -45%;
+}
+.contatos-2 p{
+    font-size: clamp(14px, 2vw, 20px);
+    color: #fff;
+    width: auto;
+}
+.rodape{
+    background-color: #fff;
+    text-align: center;
+    height: 5vh;
+    align-items: center;       /* Centraliza horizontalmente */
+    justify-content: center;
+    display: flex;
+}
+.rodape p{
+    padding: 30px auto;
+}

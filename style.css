@@ -1,0 +1,294 @@
+/* Geral */
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+/* Classes */
+.topo{
+    background-color: #fff;
+    position: relative;
+    width: 100%;
+    z-index: 1;
+    max-height: 20%;
+    min-height: 5%;
+    padding: 14px;
+}
+.topo p {
+  font-size: clamp(10px, 2vw, 16px);
+  color: #2f86d6;
+}
+.topo h1 {
+  font-size: clamp(16px, 4vw, 32px);
+  color: #000;
+}
+.topo a {
+  font-size: clamp(10px, 2vw, 18px);
+  color: #233032;
+  text-decoration: none;
+  margin-left: 8px;
+}
+.topo-1{
+    position: relative;
+    left: 10%;
+    width: 60%;
+}
+.topo-1 img{
+    width: 6%;
+    height: 80%;
+    position: absolute;
+    left: -7%;
+    top: 20%;
+}
+.topo-2{
+    position: absolute;
+    right: 2%;
+    top: 35%;
+    text-align: center;
+}
+
+/*banner*/
+.banner{
+    background-color: #2f86d6;
+    width: 100%;
+    height: 85vh;
+    position: relative;
+}
+.banner p{
+    color: #fff;
+    font-size: clamp(6px, 2vw ,16px);
+    margin-bottom: 4%;
+    text-align: justify;
+}
+.banner h2{
+    color: #fff;
+    font-size: clamp(18px, 4vw, 28px);
+    margin-bottom: 4%;
+    text-align: left;
+}
+.banner img{
+    width: 30%;
+    height: 70%;
+    position: absolute;
+    right: 15%;
+    top: 20%
+}
+.banner-1{
+    position: absolute;
+    width: 30%;
+    left: 20%;
+    top: 30%;
+}
+
+/*Primeiro anuncio*/
+.anuncio{
+    background-color: #233032;
+    width: 100%;
+    height: 20vh;
+    padding: 2%;
+    position: relative;
+}
+.anuncio p{
+    color: #fff;
+    font-size: clamp(6px, 2vw, 16px);
+}
+.anuncio h2{
+    color: #fff;
+    font-size: clamp(8px, 4vw, 24px);
+}
+.anuncio a{
+    background-color: #2f86d6;
+    color: #fff;
+    padding: 15px;
+    font-size: clamp(8px, 2vw, 18px);
+    text-decoration: none;
+    position: absolute;
+    right: 15%;
+    top: 30%
+}
+.anuncio-1{
+    position: absolute;
+    left: 15%;
+    width: 40%;
+}
+
+/* informacoes */
+.informacoes{
+    height: 70vh;
+    width: 100%;
+    padding: 2%;
+    position: relative;
+    margin-top: 10px;
+}
+.informacoes h2{
+    font-size: clamp(8px, 4vw, 32px);
+    text-align: center;
+    width: 60%;
+    margin: 20px auto 50px auto;
+}
+.informacoes p{
+    font-size: clamp(6px, 2vw, 16px);
+}
+.informacoes-1 div{
+    display: inline-block;
+    width: 30%;
+    margin: 5px;
+    text-align: center;
+}
+.informacoes img{
+    width: 40%;
+    height: 70%;
+}
+.informacoes h3{
+    font-size: clamp(8px, 3vw, 18px);
+}
+.azul{
+    color: #2f86d6;
+    font-weight: 900;
+}
+
+/*Planos*/
+.planos{
+    width: 100%;
+    height: 100vh;
+    margin-top: 100px;
+}
+.planos h2{
+    text-align: center;
+    font-size: clamp(8px, 4vw, 32px);
+    margin-bottom: 35px
+}
+.planos-1{
+    width: 80%;
+    margin: 0 auto;
+    padding: 4px;
+    height: 80vh;
+    overflow: auto;
+    position:relative;
+    box-shadow: 0 0 15px 10px #2f86d6;
+    text-align: center;
+}
+table{
+    margin: 0 auto;
+}
+table thead th h3{
+    margin-bottom: 20px;
+    font-size: clamp(6px, 3vw, 18px);
+}
+table tbody td{
+    width: 20%;
+    max-width: 1024px;
+    text-align: center;
+    font-weight: 500;
+    padding: 15px;
+}
+.planos-1 p{
+    color: #a89f9f;
+    font-size: clamp(3px, 2vw, 13px);
+}
+.planos-1 img{
+    width: 50%;
+    height: 75%;
+    max-height: 100px;
+    min-height: 10px;
+}
+table tr{
+    padding: 20px;
+    margin: auto;
+}
+table tbody{
+    width: 100%;
+}
+.impar{
+    font-size: clamp(6px, 2vw, 16px);
+    background-color: #f6f6f6;
+}
+.par{
+    font-size: clamp(6px, 2vw, 16px);
+    background-color: #f1f3f7;
+}
+
+/*Segundo anuncio*/
+.anuncio-2{
+    background-color: #2f86d6;
+    width: 100%;
+    height: 20vh;
+    padding: 2%;
+    position: relative;
+}
+.anuncio-2 h2{
+    color: #fff;
+    font-size: clamp(8px, 4vw, 24px);
+}
+.anuncio-2 a{
+    background-color: #233032;
+    color: #fff;
+    padding: 15px;
+    font-size: clamp(8px, 2vw, 18px);
+    text-decoration: none;
+    position: absolute;
+    right: 15%;
+    top: 30%
+}
+.anuncio-1-2{
+    position: absolute;
+    left: 10%;
+    width: 50%;
+}
+
+/*Contatos*/
+.contatos{
+    width: 100%;
+    height: 40vh;
+}
+.contatos h1{
+    font-size: clamp(16px, 4vw, 32px);
+    color: #000;
+    text-align: left; 
+}
+.contatos-1-1{
+    padding: 32px 6%;
+    color: #eee;
+    text-align: center;        /* Centraliza textos e inline-blocks */
+    display: flex;             /* Habilita flexbox */
+    flex-direction: column;    /* Coloca os elementos um abaixo do outro */
+    align-items: center;       /* Centraliza horizontalmente */
+    justify-content: center;   /* Centraliza verticalmente, se precisar */
+}
+.contatos-1-1 p{
+    font-size: clamp(10px, 2vw, 16px);
+    color: #2f86d6;
+}
+.contatos p{
+    font-size: clamp(10px, 2vw, 16px);
+}
+.contatos-1{
+    width: 20%;
+    margin-bottom: 40px;
+    position: relative;
+}
+.contatos-1 p{
+    text-align: left;
+}
+.contatos-1 img{
+    width: 40%;
+    height: 100%;
+    position: absolute;
+    left: -45%;
+}
+.contatos-2 p{
+    font-size: clamp(10px, 2vw, 20px);
+    color: #000;
+}
+.rodape{
+    background-color: #f1f3f7;
+    text-align: center;
+    height: 10vh;
+    align-items: center;       /* Centraliza horizontalmente */
+    justify-content: center;
+    display: flex;
+}
+.rodape p{
+    padding: 30px auto;
+}
